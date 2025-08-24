@@ -93,9 +93,39 @@
 #     app()
 
 
-# placeholders:
-def app():
-    print("Hello, World!")
+# heres an example with typer:
+import typer
+
+app = typer.Typer(
+    name="uv-cli-template",
+    help="A modern CLI template built with UV and Typer 🚀",
+    add_completion=False,
+)
+
+
+@app.command()
+def hello(world: str = "Hello World") -> None:
+    typer.secho("Hello World", fg=typer.colors.RED, bold=True)
+    typer.secho(world, fg=typer.colors.GREEN, bold=True)
+    typer.secho(world, fg=typer.colors.BLUE, bold=True)
+    typer.secho(world, fg=typer.colors.YELLOW, bold=True)
+    typer.secho(world, fg=typer.colors.MAGENTA, bold=True)
+    typer.secho(world, fg=typer.colors.CYAN, bold=True)
+    typer.secho(world, fg=typer.colors.WHITE, bold=True)
+    typer.secho(world, fg=typer.colors.BLACK, bold=True)
+
+
+@app.command()
+def version() -> None:
+    """Show version information."""
+    typer.secho("template 0.1.0", fg=typer.colors.BLUE, bold=True)
+    typer.secho("Made with love! :3", fg=typer.colors.CYAN)
+
+
+@app.command()
+def config() -> None:
+    """Show configuration information."""
+    typer.secho("Configuration:", fg=typer.colors.YELLOW, bold=True)
 
 
 if __name__ == "__main__":
