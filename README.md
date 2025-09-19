@@ -10,7 +10,7 @@ It also works as a cheat-sheet!
 
 - 🚀 Modern Python packaging with UV
 - 🎯 Multiple CLI framework examples (Typer, Click, Fire, etc.)
-- [] 🔍 Code quality with ruff and pre-commit
+- [ ] 🔍 Code quality with ruff and pre-commit
 - 📦 Ready-to-install package structure
 - 🔧 Development tools configured
 
@@ -71,12 +71,12 @@ your-cli-name = "package.main:app"  # Change entry point
 ```
 ## To-Dos
 
-- [] Build system
-- [] Tests
-- [] Dev tools
-- [] Pre-commit hooks
-- [] PyPI publishing
-- [] Linting and formatting
+- [ ] Build system
+- [ ] Tests
+- [ ] Dev tools
+- [ ] Pre-commit hooks
+- [ ] PyPI publishing
+- [ ] Linting and formatting
 
 ## Resources
 
